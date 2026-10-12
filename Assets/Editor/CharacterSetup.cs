@@ -8,6 +8,7 @@ public static class CharacterSetup
 {
     private const string ScenePath = "Assets/Scenes/SampleScene.unity";
     private const string InputActionsPath = "Assets/Settings/InputSystem_Actions.inputactions";
+    private const string IdleSpriteSheetPath = "Assets/Sprites/Idle.png";
     private const string DefaultActionMap = "Player";
 
     [MenuItem("Tools/Configurar Movimiento")]
@@ -113,6 +114,7 @@ public static class CharacterSetup
         {
             child.localPosition = Vector3.zero;
             child.localRotation = Quaternion.identity;
+            child.localScale = Vector3.one;
         }
 
         knight.transform.localScale = Vector3.one;
@@ -182,11 +184,29 @@ public static class CharacterSetup
         if (rendererProp != null && sr != null)
             rendererProp.objectReferenceValue = sr;
 
+        Sprite[] frames = LoadSprites(IdleSpriteSheetPath);
         SerializedProperty framesProp = so.FindProperty("moveFrames");
-        if (framesProp != null)
-            framesProp.ClearArray();
+        if (framesProp != null && frames.Length > 0)
+        {
+            framesProp.arraySize = frames.Length;
+            for (int i = 0; i < frames.Length; i++)
+                framesProp.GetArrayElementAtIndex(i).objectReferenceValue = frames[i];
+        }
 
         so.ApplyModifiedPropertiesWithoutUndo();
+    }
+
+    private static Sprite[] LoadSprites(string path)
+    {
+        Object[] assets = AssetDatabase.LoadAllAssetsAtPath(path);
+        System.Collections.Generic.List<Sprite> sprites = new System.Collections.Generic.List<Sprite>();
+        foreach (Object asset in assets)
+        {
+            if (asset is Sprite sprite)
+                sprites.Add(sprite);
+        }
+        sprites.Sort((a, b) => string.CompareOrdinal(a.name, b.name));
+        return sprites.ToArray();
     }
 
     private static void ConfigurePlayerInput(GameObject knight)

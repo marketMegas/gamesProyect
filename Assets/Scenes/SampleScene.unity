@@ -395,7 +395,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.32, y: 0.32}
+  m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
 --- !u!212 &502161743
 SpriteRenderer:
@@ -833,7 +833,7 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.29, y: 0.59}
+  m_Size: {x: 0.43, y: 0.59}
   m_Direction: 0
 --- !u!114 &878843491
 MonoBehaviour:
@@ -857,7 +857,17 @@ MonoBehaviour:
     m_Bits: 4294967295
   spriteRoot: {fileID: 947558534}
   spriteRenderer: {fileID: 947558536}
-  moveFrames: []
+  moveFrames:
+  - {fileID: 4723107735738678597, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: -7385789195546760866, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: 3234629978573100161, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: 6373048116405451881, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: 7264182050183361747, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: -2834552850196481573, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: 3278449094680734212, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: 3384493420599841878, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: -2331352242086191015, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
+  - {fileID: -3914248031228685145, guid: 0687a302a036a5011b959772070cc1ed, type: 3}
   frameRate: 10
 --- !u!114 &878843492
 MonoBehaviour:
@@ -916,7 +926,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.12, y: 0.12, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 878843487}
@@ -970,12 +980,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8653719598885068355, guid: 5faacb9c2cc414a89b892a5b0bf295bd, type: 3}
+  m_Sprite: {fileID: -7554498494277832466, guid: 2afe6186ac687b41699e571b4bbe01f0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.29, y: 0.59}
+  m_Size: {x: 0.43, y: 0.59}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
