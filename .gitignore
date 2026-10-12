@@ -45,6 +45,9 @@ crashlytics-build.properties
 *.app
 *.unitypackage
 
+# Imported package samples (Unity can re-import them)
+/[Aa]ssets/[Ss]amples/
+
 # Addressables packed data
 /[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
 
